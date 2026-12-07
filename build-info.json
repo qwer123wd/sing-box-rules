@@ -1,20 +1,19 @@
 {
-  "updated_at": "2026-11-30T01:59:42+00:00",
+  "updated_at": "2026-12-07T01:55:27+00:00",
   "deduplication": "exact string equality within the same rule field; no cross-field or semantic subtraction",
   "source_format_version": 2,
   "compiler": "1.15.0-alpha.13",
   "sources": {
     "media": {
       "version": 5,
-      "raw_entries": 1307,
-      "unique_entries": 1307,
+      "raw_entries": 1276,
+      "unique_entries": 1274,
       "fields": {
-        "domain": 27,
-        "domain_suffix": 1256,
-        "domain_keyword": 24
+        "domain": 188,
+        "domain_suffix": 1086
       },
       "url": "https://raw.githubusercontent.com/DustinWin/ruleset_geodata/sing-box-ruleset/media.json",
-      "sha256": "e956bcf5891a8f81b56edddee3dc7f814a9d93f87035e4cf4fc00e18e78fdda2"
+      "sha256": "fd0ea2b40410af94e98ad4d4cd9b316da36877d0c9dca5e93078336ecc2aeb06"
     },
     "microsoft": {
       "version": 2,
@@ -26,7 +25,7 @@
         "domain_keyword": 3
       },
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/microsoft.json",
-      "sha256": "38ff31ca11cd1b612a8e7f8c57633384fc7712e51450a1e9d7334934337ee0b9"
+      "sha256": "56628d9272a5921d768b913a3b39b78beb13d76a434adad38726bec8be63ba05"
     },
     "github": {
       "version": 2,
@@ -41,15 +40,14 @@
     },
     "ai": {
       "version": 5,
-      "raw_entries": 229,
-      "unique_entries": 229,
+      "raw_entries": 217,
+      "unique_entries": 217,
       "fields": {
-        "domain": 34,
-        "domain_suffix": 191,
-        "domain_keyword": 4
+        "domain": 29,
+        "domain_suffix": 188
       },
       "url": "https://raw.githubusercontent.com/DustinWin/ruleset_geodata/sing-box-ruleset/ai.json",
-      "sha256": "29bd04b5e02e0519e2f1fa92a125fec823a0cff6e2a1377d93e102f5f06dfbd3"
+      "sha256": "76bf35917f54df6bb24e063ca0d79fcd8144547917e9f733b650dcc33a6f7127"
     },
     "telegram": {
       "version": 5,
@@ -63,14 +61,14 @@
     },
     "proxy": {
       "version": 5,
-      "raw_entries": 26573,
-      "unique_entries": 26573,
+      "raw_entries": 25884,
+      "unique_entries": 25884,
       "fields": {
-        "domain": 97,
-        "domain_suffix": 26476
+        "domain": 89,
+        "domain_suffix": 25795
       },
       "url": "https://raw.githubusercontent.com/DustinWin/ruleset_geodata/sing-box-ruleset/proxy.json",
-      "sha256": "8e63497a67e297855867515653e9ceeca4d25b5c52d08ef7274cae1440926ad1"
+      "sha256": "7adb1386cb9e882a0940799ddc9802a3caf76a46f4959c3a4174254ca9405541"
     }
   },
   "fixed_files": {
@@ -117,37 +115,37 @@
   },
   "outputs": {
     "all": {
-      "entries": 27206,
+      "entries": 26445,
       "fields": {
-        "domain": 268,
-        "domain_suffix": 26907,
-        "domain_keyword": 31
+        "domain": 407,
+        "domain_suffix": 26035,
+        "domain_keyword": 3
       },
       "files": {
         "data/all.json": {
-          "sha256": "d322afb007f4b5c65db468ccb736119b3ef74ca0c68a8ec3e81239c1d173bd16",
-          "bytes": 698303
+          "sha256": "6237c03fefa9a587188620728c32d8041033aaab37a3500b19c61c325836868b",
+          "bytes": 680061
         },
         "data/all.srs": {
-          "sha256": "a5f70c65a2e3c18c112aaf05e76f1d0e0a50f0ffb4a2d360c3790b5502702e9e",
-          "bytes": 164072
+          "sha256": "ab34979955f770f751217d2e72f152beea5e39bc2b121e3be7ee6edb1b51dc4a",
+          "bytes": 159835
         }
       }
     },
     "proxy": {
-      "entries": 24897,
+      "entries": 24179,
       "fields": {
-        "domain": 92,
-        "domain_suffix": 24805
+        "domain": 73,
+        "domain_suffix": 24106
       },
       "files": {
         "data/proxy.json": {
-          "sha256": "b3077ca6211075cf6e5b6caac4515f04ada1a2fa6e08c9cc3bdbb049cffd7404",
-          "bytes": 635006
+          "sha256": "a1448205cdf0f658e52fd80ce78b35a054d2518ae6539b96c9929bcd1943d137",
+          "bytes": 615889
         },
         "data/proxy.srs": {
-          "sha256": "e8524a5fd49bb87dde4b097e12615eefb21b24815c0cc37dea7c7a5448e63338",
-          "bytes": 149972
+          "sha256": "07396f99b36796be9028c1f0aa3b61a7dffa1d3055044ee755e5a91a476b86cb",
+          "bytes": 145217
         }
       }
     }
@@ -155,86 +153,84 @@
   "mirrors": {
     "cnip": {
       "version": 5,
-      "raw_entries": 9520,
-      "unique_entries": 9520,
+      "raw_entries": 6113,
+      "unique_entries": 6113,
       "fields": {
-        "ip_cidr": 9520
+        "ip_cidr": 6113
       },
       "json_url": "https://raw.githubusercontent.com/DustinWin/ruleset_geodata/sing-box-ruleset/cnip.json",
       "srs_url": "https://raw.githubusercontent.com/DustinWin/ruleset_geodata/sing-box-ruleset/cnip.srs",
       "files": {
         "data/cnip.json": {
-          "sha256": "014d66da86c47e99ed4db20fed84c2443432f9d972970cc00421d6eea78d87f4",
-          "bytes": 255769
+          "sha256": "9d52712e9b864a2e5642e4fb96b466dc20f8ac3c19f6563b6645fe23634e7e34",
+          "bytes": 166865
         },
         "data/cnip.srs": {
-          "sha256": "1c9dc8c6667b46bd11a15c2066e7e98b401555b5b0274c324056f512d7e1986c",
-          "bytes": 38770
+          "sha256": "17faf63e7fd7d07a7b8f5ee86987d56afb10d4efaae11a7ebab81bb308f0acc0",
+          "bytes": 23464
         }
       }
     },
     "cn": {
       "version": 5,
-      "raw_entries": 109682,
-      "unique_entries": 109682,
+      "raw_entries": 109500,
+      "unique_entries": 109500,
       "fields": {
-        "domain": 6,
-        "domain_suffix": 109676
+        "domain": 396,
+        "domain_suffix": 109104
       },
       "json_url": "https://raw.githubusercontent.com/DustinWin/ruleset_geodata/sing-box-ruleset/cn.json",
       "srs_url": "https://raw.githubusercontent.com/DustinWin/ruleset_geodata/sing-box-ruleset/cn.srs",
       "files": {
         "data/cn.json": {
-          "sha256": "4d5a1ae31b2e4fe5c30f7c19f2a85340b7a446fe3c55dcdb66dd57097c671ada",
-          "bytes": 2590101
+          "sha256": "0461fb7a7ede4aee276726ca6e1b50319e39bc469e24774d5946b06cb63d0065",
+          "bytes": 2589288
         },
         "data/cn.srs": {
-          "sha256": "f1b2becf9570d44ef44de587f0bb46f7c48aad6392b07528188d81d5c77e5e2c",
-          "bytes": 435137
+          "sha256": "20b6ac29136fbc8ff66584a3dd373da99b61f9854fd9bf027ed6c0e016a729de",
+          "bytes": 434718
         }
       }
     },
     "ai": {
       "version": 5,
-      "raw_entries": 229,
-      "unique_entries": 229,
+      "raw_entries": 217,
+      "unique_entries": 217,
       "fields": {
-        "domain": 34,
-        "domain_suffix": 191,
-        "domain_keyword": 4
+        "domain": 29,
+        "domain_suffix": 188
       },
       "json_url": "https://raw.githubusercontent.com/DustinWin/ruleset_geodata/sing-box-ruleset/ai.json",
       "srs_url": "https://raw.githubusercontent.com/DustinWin/ruleset_geodata/sing-box-ruleset/ai.srs",
       "files": {
         "data/ai.json": {
-          "sha256": "29bd04b5e02e0519e2f1fa92a125fec823a0cff6e2a1377d93e102f5f06dfbd3",
-          "bytes": 6656
+          "sha256": "76bf35917f54df6bb24e063ca0d79fcd8144547917e9f733b650dcc33a6f7127",
+          "bytes": 6217
         },
         "data/ai.srs": {
-          "sha256": "200fac28711e5adfc36a86905df7654980acb4936f88c50e01864649cc0ef1d6",
-          "bytes": 2223
+          "sha256": "1c53451507be5b155cc37ba23511b08ea6fdebf094f2c92ecbebdc2eb60feb25",
+          "bytes": 2042
         }
       }
     },
     "media": {
       "version": 5,
-      "raw_entries": 1307,
-      "unique_entries": 1307,
+      "raw_entries": 1276,
+      "unique_entries": 1274,
       "fields": {
-        "domain": 27,
-        "domain_suffix": 1256,
-        "domain_keyword": 24
+        "domain": 188,
+        "domain_suffix": 1086
       },
       "json_url": "https://raw.githubusercontent.com/DustinWin/ruleset_geodata/sing-box-ruleset/media.json",
       "srs_url": "https://raw.githubusercontent.com/DustinWin/ruleset_geodata/sing-box-ruleset/media.srs",
       "files": {
         "data/media.json": {
-          "sha256": "e956bcf5891a8f81b56edddee3dc7f814a9d93f87035e4cf4fc00e18e78fdda2",
-          "bytes": 33867
+          "sha256": "fd0ea2b40410af94e98ad4d4cd9b316da36877d0c9dca5e93078336ecc2aeb06",
+          "bytes": 35077
         },
         "data/media.srs": {
-          "sha256": "5424e24e6954c5ee029d95ebc7fe9677d47fef55c3464f111638dadf6a60b82c",
-          "bytes": 10437
+          "sha256": "c64f3e7114b56aa80d685bf8e5e10944362c4c3cca130d7581e2917d6e3dd2ff",
+          "bytes": 10542
         }
       }
     },
@@ -260,65 +256,64 @@
     },
     "spotify": {
       "version": 5,
-      "raw_entries": 30,
-      "unique_entries": 30,
+      "raw_entries": 25,
+      "unique_entries": 25,
       "fields": {
-        "domain": 5,
-        "domain_suffix": 24,
-        "domain_keyword": 1
+        "domain": 7,
+        "domain_suffix": 18
       },
       "json_url": "https://raw.githubusercontent.com/DustinWin/ruleset_geodata/sing-box-ruleset/spotify.json",
       "srs_url": "https://raw.githubusercontent.com/DustinWin/ruleset_geodata/sing-box-ruleset/spotify.srs",
       "files": {
         "data/spotify.json": {
-          "sha256": "8f8391bc023882009f38ce9a7a1e136329fd32749f14d0f105441bcaaf123518",
-          "bytes": 1071
+          "sha256": "3a5e0d0434ad5c169ed687369dfda0e88dbc97ee4f1854f8df57f8e74a2761a8",
+          "bytes": 897
         },
         "data/spotify.srs": {
-          "sha256": "6445a7c978bce6e76a7fd16c2b374245648e9f83c9f4ee2a30ca82e06e229d8a",
-          "bytes": 401
+          "sha256": "fcb8b834c10d830fc86423d6771370d7304396580db276635632f30504ac14f9",
+          "bytes": 361
         }
       }
     },
     "private": {
       "version": 5,
-      "raw_entries": 141,
-      "unique_entries": 141,
+      "raw_entries": 137,
+      "unique_entries": 137,
       "fields": {
-        "domain": 18,
-        "domain_suffix": 123
+        "domain": 19,
+        "domain_suffix": 118
       },
       "json_url": "https://raw.githubusercontent.com/DustinWin/ruleset_geodata/sing-box-ruleset/private.json",
       "srs_url": "https://raw.githubusercontent.com/DustinWin/ruleset_geodata/sing-box-ruleset/private.srs",
       "files": {
         "data/private.json": {
-          "sha256": "cfafcbd8e3ccf1e94b42d3369c842c396099ec0e127733325d196df1d29f488b",
-          "bytes": 4319
+          "sha256": "b8811d76840460c751039e4d724743978db8e46edb5a289ea08b91391c4d2e66",
+          "bytes": 4230
         },
         "data/private.srs": {
-          "sha256": "8eea7d6faaa316ee3f5c8fb8e2f3f801775d0ea5a6d3ea947cfd70394219d5c9",
-          "bytes": 818
+          "sha256": "a605bd8f548486e23bce4705223ccbe98d4bd32d5aa6d512a25bc06f21b63289",
+          "bytes": 779
         }
       }
     },
     "apple": {
       "version": 2,
-      "raw_entries": 1668,
-      "unique_entries": 1666,
+      "raw_entries": 1673,
+      "unique_entries": 1671,
       "fields": {
-        "domain": 255,
-        "domain_suffix": 1411
+        "domain": 251,
+        "domain_suffix": 1420
       },
       "json_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/apple.json",
       "srs_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/apple.srs",
       "files": {
         "data/apple.json": {
-          "sha256": "06d80a2661d7faab12d67216102dbeaa94af179acd0328aed13c13f7e0906f27",
-          "bytes": 50202
+          "sha256": "dc0b467259695d1bda97648a47da98097d401084059740cef09806119ce183e3",
+          "bytes": 50355
         },
         "data/apple.srs": {
-          "sha256": "bffaf54f0cf64fbdeaae0d9561f57a4e47d051d6ed8be09786b51dbefe072ee6",
-          "bytes": 14694
+          "sha256": "d781d1acab886e814d37dca9b30452670a0c7e6beec97f981f9ab1e83484d644",
+          "bytes": 14681
         }
       }
     },
@@ -335,7 +330,7 @@
       "srs_url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/microsoft.srs",
       "files": {
         "data/microsoft.json": {
-          "sha256": "38ff31ca11cd1b612a8e7f8c57633384fc7712e51450a1e9d7334934337ee0b9",
+          "sha256": "56628d9272a5921d768b913a3b39b78beb13d76a434adad38726bec8be63ba05",
           "bytes": 23138
         },
         "data/microsoft.srs": {
@@ -367,8 +362,8 @@
     }
   },
   "proxy_removed_by_field": {
-    "domain": 5,
-    "domain_suffix": 1671
+    "domain": 16,
+    "domain_suffix": 1689
   },
-  "proxy_removed_total": 1676
+  "proxy_removed_total": 1705
 }
